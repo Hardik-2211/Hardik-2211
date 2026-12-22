@@ -103,7 +103,6 @@ Core Team Member, Robotronics Club, IIT Mandi
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hardik-2211&theme=github_dark" alt="GitHub contributions over the last year" width="100%">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hardik-2211&layout=compact&disable_animations=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" alt="Most used languages in public repositories">
 
 </div>
 
